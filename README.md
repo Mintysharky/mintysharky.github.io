@@ -1,2 +1,2 @@
-# mintysharky.github.io
+# NeilWebsite
 Personal Website
